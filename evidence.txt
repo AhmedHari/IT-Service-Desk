@@ -1,0 +1,15 @@
+test_asset_uniqueness (test_desk.DeskTest.test_asset_uniqueness) ... ok
+test_breach (test_desk.DeskTest.test_breach) ... ok
+test_invalid_asset (test_desk.DeskTest.test_invalid_asset) ... ok
+test_priority (test_desk.DeskTest.test_priority) ... ok
+test_real_http (test_desk.DeskTest.test_real_http) ... ok
+test_render_escape_and_csv (test_desk.DeskTest.test_render_escape_and_csv) ... ok
+test_ticket_lifecycle (test_desk.DeskTest.test_ticket_lifecycle) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.528s
+
+OK
+DEMO: Ticket #1 Closed; 7 events; SLA Met
+id,title,requester,priority,status,assignee,created_at,due_at,SLA
+1,Cannot reach shared folder,Demo Employee,P3,Closed,Demo Technician,2026-12-26T01:27:20+00:00,2026-12-27T01:27:20+00:00,Met
